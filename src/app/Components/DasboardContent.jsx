@@ -3,7 +3,7 @@ import React, { useState } from 'react';
 const DasboardContent = () => {
     const [isDarkMode, setIsDarkMode] = useState(false);
     return (
-        <div className="flex-1 overflow-auto">
+        <div className="overflow-auto">
             <div className={`p-8 ${isDarkMode ? 'bg-gray-900' : 'bg-gray-50'}`}>
                 <div className={`rounded-lg p-8 text-center ${isDarkMode ? 'bg-gray-800' : 'bg-white'} shadow-lg`}>
                     <h1 className={`text-3xl font-bold mb-4 ${isDarkMode ? 'text-white' : 'text-gray-900'}`}>

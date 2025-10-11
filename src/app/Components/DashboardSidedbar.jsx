@@ -40,7 +40,7 @@ export default function DashboardSidebar() {
       badge: '12',
       submenu: [
         { label: 'All Products', href: '#' },
-        { label: 'Add Product', href: '#' },
+        { label: 'Add Product', href: '/dashboard/createproduct' },
         { label: 'Categories', href: '#' },
         { label: 'Inventory', href: '#' }
       ]
@@ -186,7 +186,7 @@ export default function DashboardSidebar() {
   };
 
   return (
-    <div className="min-h-screen flex bg-gray-50">
+    <div className="min-h-screen  bg-gray-50">
       {/* Mobile Menu Button */}
       <button
         onClick={() => setIsSidebarOpen(!isSidebarOpen)}
@@ -255,7 +255,7 @@ export default function DashboardSidebar() {
         </div>
       </div>
 
-      {/* Main Content Area */}
+      
       
     </div>
   );

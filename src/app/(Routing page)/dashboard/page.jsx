@@ -10,7 +10,7 @@ export default function Dashboard() {
   return (
     <div className="min-h-screen bg-base-200">
      
-      <div className="flex">
+      <div className="flex gap-4">
 
         <DasboardContent />
       </div>
