@@ -1,47 +1,32 @@
 'use client'
 import { Heart, ShoppingCart, Star, Zap } from 'lucide-react';
+import Link from 'next/link';
 import { useState } from 'react';
 
-export default function ProductCard() {
+export default function ProductCard({products}) {
+  console.log(products);
   const [isFavorite, setIsFavorite] = useState(false);
   const [imageIndex, setImageIndex] = useState(0);
   const [quantity, setQuantity] = useState(1);
 
   // Dummy product data
-  const product = {
-    id: 1,
-    name: "Premium Wireless Headphones",
-    price: 129.99,
-    originalPrice: 199.99,
-    rating: 4.8,
-    reviews: 324,
-    badge: "Sale",
-    discount: 35,
-    images: [
-      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop",
-      "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=500&h=500&fit=crop",
-      "https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=500&h=500&fit=crop"
-    ],
-    colors: ["Black", "Silver", "Blue"],
-    inStock: true,
-    bestseller: true,
-    description: "Experience crystal-clear audio with active noise cancellation"
-  };
+ 
 
   return (
-    <div className="flex items-center justify-center min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 p-4">
+   <Link href={`/products/${products.id}`} >
+     <div className="flex items-center justify-center min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 p-4">
       <div className="w-full max-w-sm bg-white rounded-2xl shadow-xl overflow-hidden hover:shadow-2xl transition-shadow duration-300">
         
         {/* Image Section */}
         <div className="relative overflow-hidden bg-gradient-to-br from-gray-100 to-gray-200 aspect-square group">
           {/* Badges */}
           <div className="absolute top-4 left-4 z-20 flex gap-2">
-            {product.badge && (
+            {products.badge && (
               <div className="bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                {product.badge}
+                {products.badge}
               </div>
             )}
-            {product.bestseller && (
+            {products.bestseller && (
               <div className="bg-gradient-to-r from-amber-400 to-orange-500 text-white px-3 py-1 rounded-full text-sm font-bold flex items-center gap-1">
                 <Zap size={14} /> Bestseller
               </div>
@@ -50,7 +35,7 @@ export default function ProductCard() {
 
           {/* Discount Badge */}
           <div className="absolute top-4 right-4 bg-black text-white px-3 py-1 rounded-lg text-sm font-bold">
-            -{product.discount}%
+            -{products.discount}%
           </div>
 
           {/* Heart Button */}
@@ -66,14 +51,14 @@ export default function ProductCard() {
 
           {/* Main Image */}
           <img
-            src={product.images[imageIndex]}
-            alt={product.name}
+            src={products.images[imageIndex]}
+            alt={products.name}
             className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
           />
 
           {/* Image Thumbnails */}
           <div className="absolute bottom-4 left-1/2 transform -translate-x-1/2 flex gap-2 z-20">
-            {product.images.map((img, idx) => (
+            {products.images.map((img, idx) => (
               <button
                 key={idx}
                 onClick={() => setImageIndex(idx)}
@@ -98,12 +83,12 @@ export default function ProductCard() {
         <div className="p-6 space-y-4">
           {/* Title */}
           <h3 className="text-lg font-bold text-gray-800 hover:text-blue-600 cursor-pointer transition-colors line-clamp-2">
-            {product.name}
+            {products.name}
           </h3>
 
           {/* Description */}
           <p className="text-sm text-gray-600 line-clamp-2">
-            {product.description}
+            {products.shortDescription}
           </p>
 
           {/* Rating */}
@@ -113,35 +98,36 @@ export default function ProductCard() {
                 <Star
                   key={i}
                   size={16}
-                  className={i < Math.floor(product.rating) ? "fill-yellow-400 text-yellow-400" : "fill-gray-300 text-gray-300"}
+                  className={i < Math.floor(products.rating) ? "fill-yellow-400 text-yellow-400" : "fill-gray-300 text-gray-300"}
                 />
               ))}
             </div>
-            <span className="text-sm font-semibold text-gray-700">{product.rating}</span>
-            <span className="text-sm text-gray-500">({product.reviews})</span>
+            <span className="text-sm font-semibold text-gray-700">{products.rating}</span>
+            <span className="text-sm text-gray-500">({products.reviews})</span>
           </div>
 
           {/* Colors */}
           <div className="flex gap-2">
-            {product.colors.map((color) => (
+            {products.colors.map((color) => (
+             
               <button
-                key={color}
+                key={color.name}
                 className="px-3 py-1 text-xs font-medium border border-gray-300 rounded-lg hover:bg-gray-100 transition-colors"
               >
-                {color}
+                {color.name}
               </button>
             ))}
           </div>
 
           {/* Price Section */}
           <div className="flex items-baseline gap-2 pt-2">
-            <span className="text-2xl font-bold text-gray-900">${product.price}</span>
-            <span className="text-sm text-gray-500 line-through">${product.originalPrice}</span>
+            <span className="text-2xl font-bold text-gray-900">${products.price}</span>
+            <span className="text-sm text-gray-500 line-through">${products.originalPrice}</span>
           </div>
 
           {/* Stock Status */}
-          <div className={`text-sm font-medium ${product.inStock ? "text-green-600" : "text-red-600"}`}>
-            {product.inStock ? "✓ In Stock" : "Out of Stock"}
+          <div className={`text-sm font-medium ${products.inStock ? "text-green-600" : "text-red-600"}`}>
+            {products.inStock ? "✓ In Stock" : "Out of Stock"}
           </div>
 
           {/* Quantity Selector */}
@@ -179,5 +165,6 @@ export default function ProductCard() {
         </div>
       </div>
     </div>
+   </Link>
   );
 }
