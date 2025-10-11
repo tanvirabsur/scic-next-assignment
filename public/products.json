@@ -1,72 +1,516 @@
-[
-  {
-    "id": 1,
-    "name": "Classic Leather Watch",
-    "price": 120,
-    "description": "Elegant leather strap watch with waterproof design.",
-    "image": "https://images.unsplash.com/photo-1519744792095-2f2205e87b6f?w=400"
-  },
-  {
-    "id": 2,
-    "name": "Wireless Headphones",
-    "price": 89,
-    "description": "Noise-cancelling over-ear headphones with 30 hours battery life.",
-    "image": "https://images.unsplash.com/photo-1518444822660-00d89bcb1c05?w=400"
-  },
-  {
-    "id": 3,
-    "name": "Smartphone Pro Max",
-    "price": 999,
-    "description": "High-performance smartphone with triple camera system.",
-    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=400"
-  },
-  {
-    "id": 4,
-    "name": "Gaming Laptop",
-    "price": 1499,
-    "description": "Powerful gaming laptop with RTX graphics card and fast SSD.",
-    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=400"
-  },
-  {
-    "id": 5,
-    "name": "Sports Running Shoes",
-    "price": 75,
-    "description": "Lightweight and comfortable running shoes for athletes.",
-    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400"
-  },
-  {
-    "id": 6,
-    "name": "Wireless Bluetooth Speaker",
-    "price": 55,
-    "description": "Portable speaker with deep bass and waterproof build.",
-    "image": "https://images.unsplash.com/photo-1519671482749-fd09be7ccebf?w=400"
-  },
-  {
-    "id": 7,
-    "name": "Stylish Sunglasses",
-    "price": 45,
-    "description": "UV protected sunglasses with modern stylish design.",
-    "image": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b?w=400"
-  },
-  {
-    "id": 8,
-    "name": "Office Ergonomic Chair",
-    "price": 210,
-    "description": "Ergonomic office chair with lumbar support and comfort padding.",
-    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=400"
-  },
-  {
-    "id": 9,
-    "name": "Designer Backpack",
-    "price": 65,
-    "description": "Durable and fashionable backpack with multiple compartments.",
-    "image": "https://images.unsplash.com/photo-1618221118493-9cfa1a6d6d6d?w=400"
-  },
-  {
-    "id": 10,
-    "name": "Digital DSLR Camera",
-    "price": 799,
-    "description": "Professional DSLR camera with high-resolution lens.",
-    "image": "https://images.unsplash.com/photo-1519183071298-a2962eadcddb?w=400"
-  }
-]
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Premium Wireless Headphones",
+      "category": "Electronics",
+      "subcategory": "Audio",
+      "price": 129.99,
+      "originalPrice": 199.99,
+      "discount": 35,
+      "currency": "USD",
+      "rating": 4.8,
+      "reviews": 324,
+      "inStock": true,
+      "stockQuantity": 45,
+      "sku": "AUDIO-001",
+      "badge": "Sale",
+      "bestseller": true,
+      "new": false,
+      "shortDescription": "Experience crystal-clear audio with active noise cancellation",
+      "longDescription": "Our Premium Wireless Headphones deliver exceptional sound quality with advanced active noise cancellation technology. Perfect for music lovers, professionals, and travelers. Features 30-hour battery life, Bluetooth 5.0 connectivity, and premium comfort padding for all-day wear.",
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=800&h=800&fit=crop"
+      ],
+      "colors": [
+        { "name": "Black", "hex": "#000000", "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500&h=500&fit=crop" },
+        { "name": "Silver", "hex": "#C0C0C0", "image": "https://images.unsplash.com/photo-1484704849700-f032a568e944?w=500&h=500&fit=crop" },
+        { "name": "Blue", "hex": "#0000FF", "image": "https://images.unsplash.com/photo-1487215078519-e21cc028cb29?w=500&h=500&fit=crop" }
+      ],
+      "sizes": [],
+      "specifications": {
+        "brand": "AudioPro",
+        "model": "X1000",
+        "color": "Black",
+        "connectivity": "Bluetooth 5.0",
+        "batteryLife": "30 hours",
+        "noiseControl": "Active Noise Cancellation",
+        "weight": "250g",
+        "warranty": "2 years",
+        "material": "Premium Aluminum",
+        "driverSize": "40mm",
+        "frequency": "20Hz - 20kHz"
+      },
+      "features": [
+        "Active Noise Cancellation",
+        "30-hour battery life",
+        "Bluetooth 5.0",
+        "Premium sound quality",
+        "Comfortable padding",
+        "Foldable design",
+        "Built-in microphone",
+        "Quick charge (10 mins for 2 hours)"
+      ],
+      "tags": ["wireless", "headphones", "audio", "bluetooth", "anc"],
+      "relatedProducts": [2, 3, 4],
+      "shipping": {
+        "weight": "0.5kg",
+        "dimensions": "20x18x8 cm",
+        "shippingCost": 9.99,
+        "estimatedDays": 3,
+        "freeShippingMinimum": 50,
+        "trackingAvailable": true
+      },
+      "warranty": {
+        "months": 24,
+        "type": "Manufacturing Defect",
+        "coverage": "Full replacement or repair"
+      },
+      "returns": {
+        "daysAllowed": 30,
+        "condition": "Original packaging required",
+        "restockingFee": 0
+      },
+      "vendor": {
+        "name": "AudioPro Store",
+        "rating": 4.9,
+        "reviews": 1250,
+        "responseTime": "2 hours",
+        "returnRate": "1.2%"
+      },
+      "customerReviews": [
+        {
+          "id": 1,
+          "author": "John Doe",
+          "rating": 5,
+          "title": "Best headphones ever!",
+          "content": "Amazing sound quality and comfort. The ANC is incredible.",
+          "date": "2025-01-15",
+          "verified": true,
+          "helpful": 156
+        },
+        {
+          "id": 2,
+          "author": "Sarah Smith",
+          "rating": 4,
+          "title": "Great but a bit expensive",
+          "content": "Excellent quality, though price is on the higher side. Worth it though.",
+          "date": "2025-01-10",
+          "verified": true,
+          "helpful": 89
+        }
+      ],
+      "meta": {
+        "createdAt": "2024-01-01",
+        "updatedAt": "2025-01-20",
+        "views": 15234,
+        "conversions": 856
+      }
+    },
+    {
+      "id": 2,
+      "name": "Smart Watch Pro",
+      "category": "Electronics",
+      "subcategory": "Wearables",
+      "price": 299.99,
+      "originalPrice": 399.99,
+      "discount": 25,
+      "currency": "USD",
+      "rating": 4.6,
+      "reviews": 512,
+      "inStock": true,
+      "stockQuantity": 78,
+      "sku": "WEAR-002",
+      "badge": "Sale",
+      "bestseller": true,
+      "new": true,
+      "shortDescription": "Advanced fitness tracking and health monitoring smartwatch",
+      "longDescription": "The Smart Watch Pro combines cutting-edge technology with elegant design. Track your fitness, monitor heart rate, receive notifications, and stay connected throughout the day. Features a vibrant AMOLED display, 7-day battery life, and water resistance up to 50m.",
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1552820728-8ac41f1ce891?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1614741321423-cfea302b5d5e?w=800&h=800&fit=crop"
+      ],
+      "colors": [
+        { "name": "Space Black", "hex": "#1a1a1a", "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&h=500&fit=crop" },
+        { "name": "Silver", "hex": "#E8E8E8", "image": "https://images.unsplash.com/photo-1575311373937-040b8e1fd5b6?w=500&h=500&fit=crop" },
+        { "name": "Gold", "hex": "#FFD700", "image": "https://images.unsplash.com/photo-1552820728-8ac41f1ce891?w=500&h=500&fit=crop" }
+      ],
+      "sizes": [
+        { "name": "40mm", "available": true },
+        { "name": "44mm", "available": true }
+      ],
+      "specifications": {
+        "brand": "TechTime",
+        "model": "Pro Series",
+        "display": "1.4 AMOLED",
+        "resolution": "454x454",
+        "processor": "Snapdragon 4100+",
+        "ram": "1GB",
+        "storage": "8GB",
+        "batteryLife": "7 days",
+        "waterResistance": "50m",
+        "os": "WearOS 3.0",
+        "connectivity": "Bluetooth, WiFi, NFC"
+      },
+      "features": [
+        "Heart rate monitor",
+        "Sleep tracking",
+        "Fitness modes (100+)",
+        "GPS tracking",
+        "Water resistant",
+        "AMOLED display",
+        "Mobile payments",
+        "Customizable watch faces"
+      ],
+      "tags": ["smartwatch", "fitness", "wearable", "health"],
+      "relatedProducts": [1, 5, 6],
+      "shipping": {
+        "weight": "0.15kg",
+        "dimensions": "10x10x1.2 cm",
+        "shippingCost": 5.99,
+        "estimatedDays": 2,
+        "freeShippingMinimum": 50,
+        "trackingAvailable": true
+      },
+      "warranty": {
+        "months": 12,
+        "type": "Full Coverage",
+        "coverage": "Manufacturing defects and accidental damage"
+      },
+      "returns": {
+        "daysAllowed": 30,
+        "condition": "Unused and original packaging",
+        "restockingFee": 10
+      },
+      "vendor": {
+        "name": "TechTime Official",
+        "rating": 4.8,
+        "reviews": 2100,
+        "responseTime": "1 hour",
+        "returnRate": "0.8%"
+      },
+      "customerReviews": [
+        {
+          "id": 1,
+          "author": "Mike Johnson",
+          "rating": 5,
+          "title": "Perfect smartwatch!",
+          "content": "Battery lasts a week, great display, and accurate tracking.",
+          "date": "2025-01-18",
+          "verified": true,
+          "helpful": 234
+        }
+      ],
+      "meta": {
+        "createdAt": "2024-06-01",
+        "updatedAt": "2025-01-20",
+        "views": 22456,
+        "conversions": 1240
+      }
+    },
+    {
+      "id": 3,
+      "name": "4K Ultra HD Camera",
+      "category": "Electronics",
+      "subcategory": "Cameras",
+      "price": 649.99,
+      "originalPrice": 899.99,
+      "discount": 28,
+      "currency": "USD",
+      "rating": 4.9,
+      "reviews": 287,
+      "inStock": true,
+      "stockQuantity": 23,
+      "sku": "CAM-003",
+      "badge": "Hot Deal",
+      "bestseller": false,
+      "new": true,
+      "shortDescription": "Professional 4K video camera with advanced stabilization",
+      "longDescription": "Capture stunning 4K video with our professional-grade camera. Features advanced optical image stabilization, slow-motion capabilities, and RAW video recording. Perfect for filmmakers, vloggers, and content creators who demand professional quality.",
+      "images": [
+        "https://images.unsplash.com/photo-1609034227505-5876f6aa4e90?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1611532736579-6b16e2b50449?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1606986628025-35d57e735ae0?w=800&h=800&fit=crop"
+      ],
+      "colors": [
+        { "name": "Black", "hex": "#000000", "image": "https://images.unsplash.com/photo-1609034227505-5876f6aa4e90?w=500&h=500&fit=crop" },
+        { "name": "Silver", "hex": "#C0C0C0", "image": "https://images.unsplash.com/photo-1611532736579-6b16e2b50449?w=500&h=500&fit=crop" }
+      ],
+      "sizes": [],
+      "specifications": {
+        "brand": "CineMax",
+        "model": "UltraHD 4K",
+        "sensor": "1 inch CMOS",
+        "resolution": "20MP",
+        "videoResolution": "4K@60fps",
+        "lensZoom": "28-200mm",
+        "aperture": "f/2.8-f/11",
+        "iso": "100-3200",
+        "storageType": "SD UHS-II",
+        "batteryLife": "420 minutes"
+      },
+      "features": [
+        "4K video recording",
+        "Optical image stabilization",
+        "RAW video recording",
+        "Slow motion (60fps)",
+        "Professional color grading",
+        "Weather sealed",
+        "3.5mm audio jack",
+        "USB-C fast charging"
+      ],
+      "tags": ["camera", "4k", "video", "professional", "cinema"],
+      "relatedProducts": [7, 8, 9],
+      "shipping": {
+        "weight": "1.8kg",
+        "dimensions": "15x12x10 cm",
+        "shippingCost": 19.99,
+        "estimatedDays": 5,
+        "freeShippingMinimum": 100,
+        "trackingAvailable": true
+      },
+      "warranty": {
+        "months": 24,
+        "type": "International Warranty",
+        "coverage": "Full coverage including accidental damage"
+      },
+      "returns": {
+        "daysAllowed": 60,
+        "condition": "Original packaging and all accessories",
+        "restockingFee": 0
+      },
+      "vendor": {
+        "name": "CineMax Pro Store",
+        "rating": 4.9,
+        "reviews": 1856,
+        "responseTime": "30 minutes",
+        "returnRate": "0.5%"
+      },
+      "customerReviews": [
+        {
+          "id": 1,
+          "author": "Emma Wilson",
+          "rating": 5,
+          "title": "Exceptional video quality",
+          "content": "Professional grade camera at an affordable price. Highly recommended for content creators.",
+          "date": "2025-01-19",
+          "verified": true,
+          "helpful": 178
+        }
+      ],
+      "meta": {
+        "createdAt": "2024-10-01",
+        "updatedAt": "2025-01-20",
+        "views": 8932,
+        "conversions": 456
+      }
+    },
+    {
+      "id": 4,
+      "name": "Minimalist Leather Backpack",
+      "category": "Fashion",
+      "subcategory": "Bags",
+      "price": 89.99,
+      "originalPrice": 129.99,
+      "discount": 31,
+      "currency": "USD",
+      "rating": 4.7,
+      "reviews": 445,
+      "inStock": true,
+      "stockQuantity": 120,
+      "sku": "BAG-004",
+      "badge": "Sale",
+      "bestseller": true,
+      "new": false,
+      "shortDescription": "Premium genuine leather backpack with minimalist design",
+      "longDescription": "Elevate your everyday carry with our handcrafted leather backpack. Made from premium Italian leather, this minimalist design offers both style and functionality. Perfect for work, travel, or casual outings. Features multiple compartments, laptop protection, and a lifetime guarantee.",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&h=800&fit=crop"
+      ],
+      "colors": [
+        { "name": "Black", "hex": "#1a1a1a", "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop" },
+        { "name": "Cognac", "hex": "#8B4513", "image": "https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=500&h=500&fit=crop" },
+        { "name": "Tan", "hex": "#D2B48C", "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=500&fit=crop" }
+      ],
+      "sizes": [
+        { "name": "Standard", "available": true },
+        { "name": "Large", "available": true }
+      ],
+      "specifications": {
+        "brand": "LeatherCraft",
+        "material": "Genuine Italian Leather",
+        "lining": "Canvas",
+        "capacity": "25L",
+        "dimensions": "45x35x15 cm",
+        "weight": "1.2kg",
+        "handles": "Leather handles with padding",
+        "straps": "Adjustable padded shoulder straps",
+        "compartments": 5,
+        "pockets": "Multiple internal pockets"
+      },
+      "features": [
+        "Genuine Italian leather",
+        "Laptop compartment (15-inch)",
+        "Waterproof lining",
+        "Multiple compartments",
+        "Adjustable straps",
+        "Lifetime guarantee",
+        "RFID blocking",
+        "Handcrafted quality"
+      ],
+      "tags": ["leather", "backpack", "fashion", "travel", "minimalist"],
+      "relatedProducts": [10, 11, 12],
+      "shipping": {
+        "weight": "1.5kg",
+        "dimensions": "50x40x20 cm",
+        "shippingCost": 7.99,
+        "estimatedDays": 4,
+        "freeShippingMinimum": 50,
+        "trackingAvailable": true
+      },
+      "warranty": {
+        "months": 1200,
+        "type": "Lifetime Guarantee",
+        "coverage": "Manufacturing defects and material failure"
+      },
+      "returns": {
+        "daysAllowed": 90,
+        "condition": "Unused and original condition",
+        "restockingFee": 0
+      },
+      "vendor": {
+        "name": "LeatherCraft Artisans",
+        "rating": 4.95,
+        "reviews": 3456,
+        "responseTime": "4 hours",
+        "returnRate": "2.1%"
+      },
+      "customerReviews": [
+        {
+          "id": 1,
+          "author": "David Brown",
+          "rating": 5,
+          "title": "Beautiful and durable",
+          "content": "Excellent craftsmanship. The leather quality is outstanding.",
+          "date": "2025-01-17",
+          "verified": true,
+          "helpful": 289
+        }
+      ],
+      "meta": {
+        "createdAt": "2024-02-01",
+        "updatedAt": "2025-01-20",
+        "views": 34567,
+        "conversions": 2145
+      }
+    },
+    {
+      "id": 5,
+      "name": "Ergonomic Office Chair",
+      "category": "Furniture",
+      "subcategory": "Office",
+      "price": 349.99,
+      "originalPrice": 499.99,
+      "discount": 30,
+      "currency": "USD",
+      "rating": 4.5,
+      "reviews": 678,
+      "inStock": true,
+      "stockQuantity": 32,
+      "sku": "FURN-005",
+      "badge": "Sale",
+      "bestseller": true,
+      "new": false,
+      "shortDescription": "Premium ergonomic office chair with lumbar support",
+      "longDescription": "Transform your workspace with our premium ergonomic office chair. Designed with healthcare professionals and ergonomists to provide optimal support for long work hours. Features adjustable lumbar support, breathable mesh, and a smooth rocking mechanism.",
+      "images": [
+        "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=800&h=800&fit=crop",
+        "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=800&h=800&fit=crop"
+      ],
+      "colors": [
+        { "name": "Black", "hex": "#000000", "image": "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=500&h=500&fit=crop" },
+        { "name": "Gray", "hex": "#808080", "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=500&h=500&fit=crop" },
+        { "name": "Blue", "hex": "#0066CC", "image": "https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04?w=500&h=500&fit=crop" }
+      ],
+      "sizes": [
+        { "name": "Medium", "available": true },
+        { "name": "Large", "available": true }
+      ],
+      "specifications": {
+        "brand": "ComfortPro",
+        "material": "Breathable mesh",
+        "seatHeight": "45-55 cm",
+        "backHeight": "70 cm",
+        "armrests": "Adjustable 3D",
+        "wheels": "Smooth-rolling casters",
+        "baseMaterial": "Heavy-duty nylon",
+        "weight": "18kg",
+        "capacity": "150kg",
+        "warranty": "5 years"
+      },
+      "features": [
+        "Adjustable lumbar support",
+        "Breathable mesh backrest",
+        "Height adjustable",
+        "Armrest adjustment (3D)",
+        "Rocking mechanism",
+        "Smooth-rolling casters",
+        "Heavy-duty construction",
+        "Tilt tension control"
+      ],
+      "tags": ["office", "chair", "ergonomic", "furniture", "work"],
+      "relatedProducts": [13, 14, 15],
+      "shipping": {
+        "weight": "22kg",
+        "dimensions": "68x68x110 cm",
+        "shippingCost": 29.99,
+        "estimatedDays": 7,
+        "freeShippingMinimum": 200,
+        "trackingAvailable": true
+      },
+      "warranty": {
+        "months": 60,
+        "type": "Full Coverage",
+        "coverage": "Manufacturing defects and structural failure"
+      },
+      "returns": {
+        "daysAllowed": 30,
+        "condition": "Unused, assembly only",
+        "restockingFee": 50
+      },
+      "vendor": {
+        "name": "ComfortPro Official",
+        "rating": 4.6,
+        "reviews": 4523,
+        "responseTime": "2 hours",
+        "returnRate": "3.2%"
+      },
+      "customerReviews": [
+        {
+          "id": 1,
+          "author": "Lisa Anderson",
+          "rating": 4,
+          "title": "Great support for long hours",
+          "content": "Very comfortable. Back pain has reduced significantly since using this chair.",
+          "date": "2025-01-16",
+          "verified": true,
+          "helpful": 412
+        }
+      ],
+      "meta": {
+        "createdAt": "2023-08-01",
+        "updatedAt": "2025-01-20",
+        "views": 45678,
+        "conversions": 2876
+      }
+    }
+  ]
+}

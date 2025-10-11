@@ -5,8 +5,8 @@ import HeroSlider from "./Components/Slider";
 export default function Home() {
   return (
     <>
-      {/* <Hero/> */}
-      <HeroSlider/>
+      <Hero/>
+      {/* <HeroSlider/> */}
       <FetuardProducts/>
     </>
   );
