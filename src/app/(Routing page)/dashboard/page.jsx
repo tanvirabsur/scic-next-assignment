@@ -1,22 +1,20 @@
 // ...existing code...
 "use client";
-import DashboardContent from "@/app/Components/DashboardContent";
-import DashboardNav from "@/app/Components/DashboardNav";
-import LargeSidebar from "@/app/Components/LargeSidebar";
+
+import DasboardContent from "@/app/Components/DasboardContent";
+import DashboardSidebar from "@/app/Components/DashboardSidedbar";
 import React from "react";
 
 export default function Dashboard() {
-  
 
   return (
     <div className="min-h-screen bg-base-200">
-
-
+     
       <div className="flex">
-        
-        <DashboardContent/>
+
+        <DasboardContent />
       </div>
-      
+
     </div>
   );
 }
