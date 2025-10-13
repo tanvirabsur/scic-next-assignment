@@ -79,6 +79,13 @@ export default function Navbar() {
                             About
                         </Link>
                         <Link
+                            href="/dashboard"
+                            className="block text-gray-700 hover:text-blue-600 transition"
+                            onClick={() => setIsOpen(false)}
+                        >
+                            Dashboard
+                        </Link>
+                        <Link
                             href="/contact"
                             className="block text-gray-700 hover:text-blue-600 transition"
                             onClick={() => setIsOpen(false)}
